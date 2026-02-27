@@ -276,7 +276,7 @@ resource.labels.service_name="iris-api"
 
 ## 👩‍💻 Author
 
-**Vaishnavi** — [@vaishnavi10200](https://github.com/vaishnavi10200)
+**Prerana Hippargi** — [@preranah7](https://github.com/preranah7)
 
 ---
 
